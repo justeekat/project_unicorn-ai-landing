@@ -9,6 +9,13 @@
       href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jua&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jua&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="reset.css" />
     <link rel="stylesheet" href="home/home.css" />
     <title>Document</title>
   </head>
@@ -17,6 +24,7 @@
       <h2>mythos</h2>
       <nav>
         <svg
+          class="traits"
           width="28"
           height="17"
           viewBox="0 0 28 17"
@@ -33,5 +41,172 @@
         <a href="../contact/contact.html">CONTACT</a>
       </nav>
     </header>
+    <main>
+      <div class="top-main">
+        <h1>Find that elusive<br />unicorn.</h1>
+        <p class="h1-desc">
+          Mythos will enable you to discover the newest<br />startups to invest
+          in. Powered by AI, used by <br />millions of humans.
+        </p>
+        <button class="trial">FREE TRIAL</button>
+      </div>
+      <img class="wave" src="assets/wave.png" />
+      <img class="unicorn" src="assets/unicorn.png" />
+      <section class="features">
+        <div class="star features-box">
+          <svg
+            width="40"
+            height="40"
+            viewBox="0 0 40 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M40 17.7778H25.3333L35.7778 7.33333L32.6667 4.22222L22.2222 14.6667V0H17.7778V14.8889L7.33333 4.44444L4.22222 7.55555L14.2222 17.7778H0V22.2222H14.6667L4.22222 32.6667L7.33333 35.7778L17.7778 25.3333V40H22.2222V25.7778L32.4444 36L35.5556 32.6667L25.1111 22.2222H40V17.7778Z"
+              fill="#48D0B7"
+            />
+          </svg>
+          <p class="features-title">AI-powered matching</p>
+          <p class="features-desc">
+            Phasellus ac mi magna. Sed scelerisque,<br />turpis vitae consequat
+            vehicula, sem turpis<br />pretium tellus, tempor posuere turpis est
+            ac<br />
+            velit.
+          </p>
+        </div>
+        <div class="bell features-box">
+          <svg
+            width="35"
+            height="40"
+            viewBox="0 0 35 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M35 32.381V34.2857H0V32.381L3.88889 28.5714V17.1429C3.88889 11.2381 7.83611 6.03809 13.6111 4.3619C13.6111 4.17143 13.6111 4 13.6111 3.80952C13.6111 2.79918 14.0208 1.83021 14.7501 1.11578C15.4795 0.401359 16.4686 0 17.5 0C18.5314 0 19.5206 0.401359 20.2499 1.11578C20.9792 1.83021 21.3889 2.79918 21.3889 3.80952C21.3889 4 21.3889 4.17143 21.3889 4.3619C27.1639 6.03809 31.1111 11.2381 31.1111 17.1429V28.5714L35 32.381ZM21.3889 36.1905C21.3889 37.2008 20.9792 38.1698 20.2499 38.8842C19.5206 39.5986 18.5314 40 17.5 40C16.4686 40 15.4795 39.5986 14.7501 38.8842C14.0208 38.1698 13.6111 37.2008 13.6111 36.1905"
+              fill="#48D0B7"
+            />
+          </svg>
+          <p class="features-title">Immediate notifications</p>
+          <p class="features-desc">
+            Phasellus ac mi magna. Sed scelerisque,<br />turpis vitae consequat
+            vehicula, sem turpis<br />pretium tellus, tempor posuere turpis est
+            ac<br />
+            velit.
+          </p>
+        </div>
+        <div class="dollars features-box">
+          <svg
+            width="20"
+            height="40"
+            viewBox="0 0 20 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M0 26.6667H4C4 29.0667 6.74 31.1111 10 31.1111C13.26 31.1111 16 29.0667 16 26.6667C16 24.2222 13.92 23.3333 9.52 22.1556C5.28 20.9778 0 19.5111 0 13.3333C0 9.35556 2.94 5.97778 7 4.84444V0H13V4.84444C17.06 5.97778 20 9.35556 20 13.3333H16C16 10.9333 13.26 8.88889 10 8.88889C6.74 8.88889 4 10.9333 4 13.3333C4 15.7778 6.08 16.6667 10.48 17.8444C14.72 19.0222 20 20.4889 20 26.6667C20 30.6444 17.06 34.0222 13 35.1556V40H7V35.1556C2.94 34.0222 0 30.6444 0 26.6667Z"
+              fill="#48D0B7"
+            />
+          </svg>
+          <p class="features-title">Protected payments</p>
+          <p class="features-desc">
+            Phasellus ac mi magna. Sed scelerisque,<br />turpis vitae consequat
+            vehicula, sem turpis<br />pretium tellus, tempor posuere turpis est
+            ac<br />
+            velit.
+          </p>
+        </div>
+      </section>
+      <section class="objectives">
+        <div class="error">
+          <div class="objectives-text">
+            <p class="objectives-sub-title">AI-POWERED MATCHING</p>
+            <p class="objectives-title">Avoid human error</p>
+            <p class="objectives-desc">
+              Ut sapien lectus, vultputate vitae lacus vel, incidunt<br />sodales
+              ipsum,<br />Proin a sem molestie, pulvinar ante non, laoreet
+              ipsum.<br />Sed nec<br />pretium est. Nunc lectus sem.
+            </p>
+          </div>
+          <img class="objectives-img" src="assets/ai-powered.png" />
+        </div>
+        <div class="alert">
+          <div class="objectives-text test">
+            <p class="objectives-sub-title">IMMEDIATE NOTIFICATIONS</p>
+            <p class="objectives-title">Never miss an alert again</p>
+            <p class="objectives-desc">
+              Lorem ipsum dolor sit amet,
+              <span style="color: #cf468d">consectetur adipiscing</span>
+              elit.<br />Sed prunus neque, tempor sit amet fringilla in,
+              aliquam<br />et justo. Aenean ac porta urna. Nulam qui mattis
+              mauris.
+            </p>
+          </div>
+          <img class="alert-img" src="assets/insta-notif.png" />
+        </div>
+        <div class="payments">
+          <div class="objectives-text">
+            <p class="objectives-sub-title">PROTECTED PAYMENTS</p>
+            <p class="objectives-title">Send payments from anywhere</p>
+            <p class="objectives-desc">
+              Ut sapien lectus, vulputate vitae lacus vel, tincidunt<br />sodales
+              ipsum.
+              <span style="color: #cf468d">Proin a semmattis,</span> pulvinar
+              ante non,<br />laoreet ipsum. Sed nec pretium est. Nunc lectus
+              sem.
+            </p>
+          </div>
+          <img class="payments-img" src="assets/secure-payment.png" />
+        </div>
+      </section>
+      <section class="contact">
+        <p class="started">Get Started with Mythos today</p>
+        <p class="started-desc">
+          Contact us to find the next undiscovered unicorn.
+        </p>
+        <form>
+          <div class="type">
+            <label for="email">Email address</label>
+            <input id="email" placeholder="Email address" />
+          </div>
+          <button class="contact-button">CONTACT</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="mythos-footer">
+        <p class="mythos-footer-text">mythos</p>
+        <p class="copyright">©2023 Mythos LLC</p>
+      </div>
+      <section class="grid">
+        <div class="company">
+          <p class="footer-title">Company</p>
+          <a href="https://google.com" class="a-footer">About</a>
+          <a href="https://google.com" class="a-footer">News & Press</a>
+          <a href="https://google.com" class="a-footer">Careers</a>
+          <a href="https://google.com" class="a-footer">Contact</a>
+        </div>
+        <div class="follow">
+          <p class="footer-title">Follow</p>
+          <a href="https://google.com" class="a-footer">Twitter</a>
+          <a href="https://google.com" class="a-footer">Facebook</a>
+          <a href="https://google.com" class="a-footer">Instagram</a>
+          <a href="https://google.com" class="a-footer">Youtube</a>
+        </div>
+        <div class="support">
+          <p class="footer-title">Support</p>
+          <a href="https://google.com" class="a-footer">Customer Support</a>
+          <a href="https://google.com" class="a-footer">Community Market</a>
+          <a href="https://google.com" class="a-footer">Knowlege Base</a>
+        </div>
+        <div class="ressources">
+          <p class="footer-title">Resources</p>
+          <a href="https://google.com" class="a-footer">Privacy Policy</a>
+          <a href="https://google.com" class="a-footer">Terme Of Use</a>
+        </div>
+        <hr />
+        <img class="unicorn-footer" src="assets/unicorn-footer.png" />
+      </section>
+    </footer>
   </body>
 </html>
