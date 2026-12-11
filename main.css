@@ -1,0 +1,290 @@
+body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #9260e8;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  padding: 20px;
+  padding-bottom: 0;
+}
+
+nav {
+  width: 45%;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+h2 {
+  color: white;
+  font-weight: 400;
+  font-size: 24px;
+  font-family: "ADLaM Display", system-ui;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  display: none;
+}
+
+.top-main {
+  background-color: #9260e8;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 42px;
+  color: white;
+}
+
+.h1-desc {
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+}
+
+.trial {
+  font-weight: 700;
+  font-size: 14px;
+  background-color: #48d0b7;
+  border-radius: 9999px;
+  border: none;
+  color: white;
+  width: max-content;
+  padding: 15px;
+  margin: 10px 0;
+}
+
+.wave {
+  position: absolute;
+  top: 474px;
+  right: 0;
+  width: 100%;
+}
+
+.unicorn {
+  display: none;
+}
+
+.contact {
+  background: linear-gradient(90deg, #523682 0%, #6062e8 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.started {
+  font-weight: 800;
+  font-size: 32px;
+  color: white;
+}
+
+.started-desc {
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+}
+
+label {
+  font-weight: 600;
+  font-size: 14px;
+  color: white;
+}
+
+input {
+  font-weight: 500;
+  font-size: 14px;
+  color: #a2a2a2;
+  border-radius: 4px;
+  background-color: white;
+  border: none;
+  width: 80%;
+}
+
+.contact-button {
+  background-color: white;
+  border-radius: 9999px;
+  padding: 12px;
+  width: max-content;
+  border: none;
+  color: #5c55c9;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+form {
+  display: flex;
+}
+
+.type {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mythos-footer-text {
+  font-family: "ADLaM Display", system-ui;
+  color: #3a3a3a;
+  font-weight: 400;
+  font-size: 32px;
+}
+
+.copyright {
+  color: #a2a2a2;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-areas:
+    "company support"
+    "follow ressources";
+  gap: 12px;
+}
+
+.company {
+  grid-area: company;
+}
+
+.support {
+  grid-area: support;
+}
+
+.follow {
+  grid-area: follow;
+}
+
+.ressources {
+  grid-area: ressources;
+}
+
+.footer-title {
+  font-weight: 800;
+  font-size: 16px;
+  color: #3a3a3a;
+}
+
+.a-footer {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: #a2a2a2;
+}
+
+hr {
+  display: none;
+  grid-area: hr;
+}
+
+.unicorn-footer {
+  display: none;
+  grid-area: unicorn-footer;
+}
+
+@media screen and (width > 375px) {
+  .wave {
+    top: 357px;
+  }
+
+  .trial {
+    margin: 20px 0;
+  }
+
+  .unicorn {
+    display: block;
+    width: 35%;
+    position: absolute;
+    bottom: 290px;
+    right: 60px;
+  }
+
+  .features {
+    grid-template-areas:
+      "star bell"
+      "dollars dollars";
+  }
+
+  .traits {
+    display: none;
+  }
+
+  a {
+    display: block;
+  }
+
+  .error {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .alert {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .payments {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .grid {
+    grid-template-areas: "company support follow ressources";
+  }
+}
+
+@media screen and (width > 768px) {
+  .unicorn {
+    width: 25%;
+    right: 200px;
+  }
+
+  .trial {
+    margin-bottom: 100px;
+  }
+
+  .wave {
+    top: 386px;
+  }
+
+  hr {
+    display: block;
+    width: 0px;
+    height: 20%;
+    border: 1px solid #e0e0e0;
+  }
+
+  .unicorn-footer {
+    display: block;
+    width: 20%;
+  }
+
+  .grid {
+    grid-template-areas: "company support follow ressources hr unicorn-footer";
+  }
+}
